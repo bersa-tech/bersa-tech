@@ -58,7 +58,7 @@
       <h3>Kasa</h3>
       Peer-to-peer home rentals: routing, gallery, reusable components and a responsive layout.
       <br><br>
-      🌐 <b><a href="https://saber-llit-kasa.vercel.app">Live</a> · 2024</b><br>
+      📚 <b>Completed learning project · 2024</b><br>
       <sub><code>React</code> <code>React Router</code> <code>SCSS</code></sub>
     </td>
   </tr>
@@ -135,7 +135,7 @@ L'IA accélère mon travail, **je garde la main sur chaque décision.**
 - **3D-IA** : un SaaS qui chiffre une pièce d'impression 3D en une minute (analyse STL et STEP, prix côté serveur, devis PDF, back-office). ✅ Livré · Neostorm · 2025.
 - **FIGUEA** : une marque d'huile de figue de barbarie menée de A à Z, jusqu'à une boutique Hydrogen branchée sur Shopify. 🧪 Boutique de test · 2026.
 - **Maison Luna** : une boutique Shopify headless (Hydrogen, Oxygen). 📚 Apprentissage · 2026.
-- **Kasa** : une application React de location de logements. 🌐 [En ligne](https://saber-llit-kasa.vercel.app) · 2024.
+- **Kasa** : une application React de location de logements. 📚 Apprentissage terminé · 2024.
 - **Notes for Success** : une application de notes full stack, Supabase avec RLS sur chaque table, 232 tests unitaires et d'intégration, 94 tests de bout en bout. 📚 Apprentissage terminé · 2026.
 - **[Mon portfolio](https://saber-llit.vercel.app)** : six chapitres sur une lumière générative en WebGL. Next.js, TypeScript, SCSS.
 - **OpenClassrooms** : dix projets validés par des mentors. 🎓 2024.
