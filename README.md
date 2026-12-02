@@ -3,19 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://saber-llit.vercel.app"><img src="https://img.shields.io/badge/Portfolio-saber--llit.vercel.app-8fd8dd?style=for-the-badge&labelColor=05090b" alt="Portfolio"></a>
+  <a href="https://www.saberllit.com"><img src="https://img.shields.io/badge/Portfolio-saberllit.com-8fd8dd?style=for-the-badge&labelColor=05090b" alt="Portfolio"></a>
+  <a href="https://www.50ms.studio"><img src="https://img.shields.io/badge/Studio-50ms.studio-d4ee51?style=for-the-badge&labelColor=05090b" alt="50ms web studio"></a>
   <a href="https://www.linkedin.com/in/llitsaber/"><img src="https://img.shields.io/badge/LinkedIn-llitsaber-8fd8dd?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05090b" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/%E2%97%8F_Open_to_work-remote_%C2%B7_abroad-1fbf5b?style=for-the-badge&labelColor=05090b" alt="Open to work, remote or abroad">
 </p>
 
 <p align="center">
   I design and ship <b>complete web applications</b>, from the interface to the back end, all the way to production.<br>
-  AI speeds up my work; <b>I stay in charge of every decision.</b>
+  AI speeds up my work; <b>I stay in charge of every decision.</b><br>
+  Founder of <a href="https://www.50ms.studio"><b>50ms</b></a>, my web studio: custom websites, Shopify stores and web applications.
 </p>
 
 <br>
 
-<a href="https://saber-llit.vercel.app">
+<a href="https://www.saberllit.com">
   <img src="assets/portfolio.gif" alt="Portfolio demo: the index decodes itself, then the chapters scroll by: road notes, projects, experience, information, method and contact" width="100%">
 </a>
 
@@ -24,6 +26,19 @@
 </p>
 
 ## ✦ Selected work
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://www.50ms.studio"><img src="assets/50ms.gif" alt="50ms: the 50 ms loader, then the home page of the studio" width="100%"></a>
+      <h3>50ms · my web studio</h3>
+      Custom showcase websites, Shopify stores and web applications. A bilingual site with its offers and prices (showcase sites from €590, Shopify stores from €1,990), an 11-article blog, a contact form and structured data for Google.
+      <br><br>
+      🌐 <b><a href="https://www.50ms.studio">Live · 50ms.studio</a> · 2026</b><br>
+      <sub><code>Next.js</code> <code>React 19</code> <code>TypeScript</code> <code>SCSS Modules</code> <code>SEO</code></sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -78,7 +93,7 @@
       <b>Training · 2024</b>
       <br><br>
       <h3>🔒 Private repositories</h3>
-      Client work and training stay private. Demos, videos and details are on the <a href="https://saber-llit.vercel.app"><b>portfolio</b></a>.
+      Client work and training stay private. Demos, videos and details are on the <a href="https://www.saberllit.com"><b>portfolio</b></a>.
     </td>
   </tr>
 </table>
@@ -127,17 +142,19 @@ Before code, **seven years close to customers and the field**: customer service,
 
 Je conçois et je livre des **applications web complètes**, de l'interface au back-end, jusqu'à la mise en production.
 L'IA accélère mon travail, **je garde la main sur chaque décision.**
+Fondateur de **[50ms](https://www.50ms.studio)**, mon studio web : sites sur mesure, boutiques Shopify et applications web.
 
 🟢 **Je cherche un poste de développeur web, en remote ou à l'étranger.**
 
 ### Projets
 
+- **[50ms](https://www.50ms.studio)** : mon studio web (sites vitrines, boutiques Shopify, applications web) ; site bilingue avec offres, prix et blog. 🌐 En ligne · 2026.
 - **3D-IA** : un SaaS qui chiffre une pièce d'impression 3D en une minute (analyse STL et STEP, prix côté serveur, devis PDF, back-office). ✅ Livré · Neostorm · 2025.
 - **FIGUEA** : une marque d'huile de figue de barbarie menée de A à Z, jusqu'à une boutique Hydrogen branchée sur Shopify. 🧪 Boutique de test · 2026.
 - **Maison Luna** : une boutique Shopify headless (Hydrogen, Oxygen). 📚 Apprentissage · 2026.
 - **Kasa** : une application React de location de logements. 📚 Apprentissage terminé · 2024.
 - **Notes for Success** : une application de notes full stack, Supabase avec RLS sur chaque table, 232 tests unitaires et d'intégration, 94 tests de bout en bout. 📚 Apprentissage terminé · 2026.
-- **[Mon portfolio](https://saber-llit.vercel.app)** : six chapitres sur une lumière générative en WebGL. Next.js, TypeScript, SCSS.
+- **[Mon portfolio](https://www.saberllit.com)** : six chapitres sur une lumière générative en WebGL. Next.js, TypeScript, SCSS.
 - **OpenClassrooms** : dix projets validés par des mentors. 🎓 2024.
 
 ### Méthode : l'IA écrit, je décide
@@ -152,6 +169,6 @@ Depuis 2024 : la formation OpenClassrooms (intégrateur web, Bac+2), puis 3D-IA 
 
 **Paris → Dubaï → Alençon → Kuala Lumpur** · 🇫🇷 français (natif) · 🇪🇸 espagnol (C1) · 🇬🇧 anglais (professionnel)
 
-**[Portfolio](https://saber-llit.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/llitsaber/)**
+**[Portfolio](https://www.saberllit.com)** · **[LinkedIn](https://www.linkedin.com/in/llitsaber/)**
 
 </details>
