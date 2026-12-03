@@ -32,7 +32,7 @@
     <td valign="top">
       <a href="https://www.50ms.studio"><img src="assets/50ms.gif" alt="50ms: the 50 ms loader, then the home page of the studio" width="100%"></a>
       <h3>50ms · my web studio</h3>
-      Custom showcase websites, Shopify stores and web applications. A bilingual site with its offers and prices (showcase sites from €590, Shopify stores from €1,990), an 11-article blog, a contact form and structured data for Google.
+      Custom showcase websites, Shopify stores and web applications. A bilingual site with its offers and prices (showcase sites from €2,490, Shopify stores from €2,690), an 11-article blog, a contact form and structured data for Google.
       <br><br>
       🌐 <b><a href="https://www.50ms.studio">Live · 50ms.studio</a> · 2026</b><br>
       <sub><code>Next.js</code> <code>React 19</code> <code>TypeScript</code> <code>SCSS Modules</code> <code>SEO</code></sub>
